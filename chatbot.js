@@ -1,5 +1,5 @@
 (() => {
-    const API_URL = "/api/chat"; // Same-origin when Flask serves the portfolio.
+    const API_URL = "https://pranav-ai-backend.onrender.com"; // Same-origin when Flask serves the portfolio.
     const menuButton = document.getElementById("aiMenuButton");
     const panel = document.getElementById("pranavAiPanel");
     const closeButton = document.getElementById("aiCloseButton");
