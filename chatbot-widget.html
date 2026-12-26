@@ -1,0 +1,44 @@
+<!-- Pranav AI: add this near the end of <body>, before your script tags. -->
+<button class="ai-menu-button" id="aiMenuButton"
+        type="button" aria-label="Open Pranav AI chat"
+        aria-controls="pranavAiPanel" aria-expanded="false">
+    <span class="ai-menu-icon" aria-hidden="true">
+        <span></span><span></span><span></span>
+    </span>
+    <span class="ai-menu-label">Ask AI</span>
+</button>
+
+<section class="ai-chat-panel" id="pranavAiPanel"
+         aria-label="Chat with Pranav AI" aria-hidden="true">
+    <header class="ai-chat-header">
+        <div class="ai-chat-heading">
+            <span class="ai-status-dot"></span>
+            <div>
+                <strong>Pranav AI</strong>
+                <small>Ask me anything about Pranav</small>
+            </div>
+        </div>
+        <div class="ai-chat-actions">
+            <button type="button" id="aiClearButton" aria-label="Clear conversation"
+                    title="Clear conversation">↻</button>
+            <button type="button" id="aiCloseButton" aria-label="Close chat"
+                    title="Close chat">×</button>
+        </div>
+    </header>
+
+    <div class="ai-chat-messages" id="aiChatMessages" aria-live="polite">
+        <div class="ai-message ai-message-bot">
+            Hey! I'm Pranav AI. Ask me something about Pranav.
+        </div>
+    </div>
+
+    <form class="ai-chat-form" id="aiChatForm">
+        <label class="sr-only" for="aiChatInput">Your message</label>
+        <textarea id="aiChatInput" rows="1" maxlength="2000"
+                  placeholder="Ask something..." required></textarea>
+        <button id="aiSendButton" type="submit" aria-label="Send message">
+            <span aria-hidden="true">➤</span>
+        </button>
+    </form>
+    <p class="ai-chat-footnote">Pranav AI can make mistakes. Don't share sensitive information.</p>
+</section>
