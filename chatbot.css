@@ -187,3 +187,68 @@
         bottom: 75px;
     }
 }
+
+
+/* ==========================================
+   CHATBOT WELCOME BANNER
+========================================== */
+
+#chatbot-hint {
+    position: absolute;
+    bottom: 76px;
+    right: 0;
+    width: 245px;
+    padding: 13px 16px;
+    background: #41476d;
+    color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    animation: hintFloat 2.5s ease-in-out infinite;
+    cursor: default;
+}
+
+/* Small pointer towards the button */
+#chatbot-hint::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    right: 23px;
+    width: 16px;
+    height: 16px;
+    background: #41476d;
+    transform: rotate(45deg);
+}
+
+.hint-title {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.hint-text {
+    font-size: 11px;
+    color: #d4d7eb;
+}
+
+@keyframes hintFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Hide banner when chatbot is open */
+#chatbot-widget:has(#chatbot-container:not(.chatbot-hidden)) #chatbot-hint {
+    display: none;
+}
+
+/* Mobile adjustment */
+@media (max-width: 480px) {
+    #chatbot-hint {
+        width: 220px;
+    }
+}
